@@ -3,7 +3,7 @@
 A responsive, accessible portfolio website for **Abdul Wasay**, a Software Engineering student at the University of Sindh, Jamshoro, focused on Data Science and Machine Learning.
 
 - **Live website:** `a-wasay-portfolio.vercel.app` 
-- **Source code:** [https://github.com/abdulwasay4203-ds/abdul-wasay-portfolio](https://github.com/abdulwasay4203-ds/my-portfolio/tree/main)
+- **Source code:** https://github.com/abdulwasay4203-ds/my-portfolio/edit/main/README.md
 
 Built for the *Professional IT Portfolio* additional activity of the Parallel and Distributed Computing course.
 
