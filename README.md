@@ -2,7 +2,7 @@
 
 A responsive, accessible portfolio website for **Abdul Wasay**, a Software Engineering student at the University of Sindh, Jamshoro, focused on Data Science and Machine Learning.
 
-- **Live website:** `https://YOUR-SITE-NAME.netlify.app` *(replace with the deployed Netlify or Vercel link)*
+- **Live website:** `a-wasay-portfolio.vercel.app` *(replace with the deployed Netlify or Vercel link)*
 - **Source code:** https://github.com/abdulwasay4203-ds/abdul-wasay-portfolio
 
 Built for the *Professional IT Portfolio* additional activity of the Parallel and Distributed Computing course.
