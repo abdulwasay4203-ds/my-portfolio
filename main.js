@@ -266,7 +266,17 @@
       done.focus();
     };
 
-    const showFailure = (data) => {
+    // Append ?debug=1 to the page address to see why a send failed (shown on the page and in the console).
+    const showReason = (error) => {
+      console.warn("Inquiry form could not be sent:", error);
+      if (!new URLSearchParams(location.search).has("debug")) return;
+      const reason = document.createElement("p");
+      reason.className = "form-reason";
+      reason.textContent = `Debug: ${error && error.message ? error.message : error}`;
+      status.append(reason);
+    };
+
+    const showFailure = (data, error) => {
       status.className = "form-status error";
       status.textContent = "Your inquiry could not be sent from this page. Your text is still in the form. You can send it with one of these instead:";
       const actions = document.createElement("div");
@@ -278,6 +288,7 @@
         makeLink("Open Mail App", mailtoLink(data.subject, text)),
       );
       status.append(actions);
+      showReason(error);
     };
 
     form.addEventListener("submit", async (event) => {
@@ -301,7 +312,7 @@
         if (!response.ok || String(result.success) !== "true") throw new Error(result.message || response.status);
         showSuccess(data);
       } catch (error) {
-        showFailure(data);
+        showFailure(data, error);
       } finally {
         clearTimeout(timer);
         submit.disabled = false;
