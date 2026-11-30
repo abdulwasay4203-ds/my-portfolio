@@ -296,6 +296,7 @@ section h2::after { content: ""; position: absolute; left: 0; bottom: 0; width: 
 .email-panel { margin-top: 16px; padding: 16px 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
 .email-to { margin: 0 0 12px; }
 .email-to strong { display: block; margin-top: 4px; font-size: 1.05em; user-select: all; overflow-wrap: anywhere; }
+.form-reason { margin: 10px 0 0; color: var(--muted); font: 13px/1.5 ui-monospace, monospace; overflow-wrap: anywhere; }
 .email-note { min-height: 1.4em; margin: 10px 0 0; color: var(--muted); font-size: 14.5px; }
 .form-done { padding: 8px 0; }
 .form-done h3 { margin-bottom: 10px; }
